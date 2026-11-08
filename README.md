@@ -33,6 +33,8 @@
 
 # <h3><samp>🛸 Recent Projects</samp></h3>
 
+🎮 &nbsp; **[Chainova](https://chainova.itszeel.site)** — Real-time multiplayer chain-reaction game with live rooms and PWA support
+
 🎬 &nbsp; **[Movie Mates](https://www.moviemates.online)** — Social movie discovery app with taste-based matching and real-time chat
 
 🎵 &nbsp; **[Spotyvibe](https://spotyvibe.vercel.app)** — Shared Spotify listening rooms with collaborative voting and live playback
