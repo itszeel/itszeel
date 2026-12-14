@@ -2,7 +2,7 @@
 
 <samp>💻 Full-Stack AI Developer · 🛠️ Indie Maker · 💡 Curious Thinker</samp>
 
-<p>I'm a <b>Full-Stack AI Developer</b> building across the entire stack and bringing AI into real products 🚀 Mostly with <b>Next.js</b>, <b>React.js</b>, <b>TypeScript</b>, <b>Node.js</b>, <b>Python</b>, <b>LangChain</b>, and <b>PostgreSQL</b> from scalable web apps to LLM workflows and AI agents. I'm never tied to one stack; I pick up whatever the project demands and focus on shipping things people <b>genuinely enjoy using</b> ✨</p>
+<p>I'm a <b>Full-Stack AI Developer</b> building across the entire stack and bringing AI into real products 🚀 Mostly with <b>Next.js</b>, <b>React.js</b>, <b>TypeScript</b>, <b>Node.js</b>, <b>Python</b>, <b>LangChain</b>, and <b>PostgreSQL</b> from scalable web apps to LLM workflows and AI agents. I'm never tied to one stack; I pick up whatever the project demands and focus on shipping things people <b>genuinely enjoy using</b></p>
 
 # <h3><samp>🧰 Things I Work With</samp></h3>
 
