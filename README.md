@@ -1,8 +1,8 @@
 <h1>Hey there, Zeel here 👋 <img src="https://komarev.com/ghpvc/?username=itszeel&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" align="right" /></h1>
 
-<samp>💻 Full-Stack Developer · 🛠️ Indie Maker · 💡 Curious Thinker</samp>
+<samp>💻 Full-Stack AI Developer · 🛠️ Indie Maker · 💡 Curious Thinker</samp>
 
-<p>I'm a <b>Full-Stack Developer</b> who works across the entire stack 🚀 Mostly with <b>Next.js</b>, <b>React.js</b>, <b>Tailwind CSS</b>, <b>TypeScript</b>, <b>Node.js</b>, and <b>PostgreSQL</b>. but I'm never tied to one stack. I pick up whatever the project demands and focus on shipping things people <b>genuinely enjoy using</b> ✨</p>
+<p>I'm a <b>Full-Stack AI Developer</b> building across the entire stack and bringing AI into real products 🚀 Mostly with <b>Next.js</b>, <b>React.js</b>, <b>TypeScript</b>, <b>Node.js</b>, <b>Python</b>, <b>LangChain</b>, and <b>PostgreSQL</b> from scalable web apps to LLM workflows and AI agents. I'm never tied to one stack; I pick up whatever the project demands and focus on shipping things people <b>genuinely enjoy using</b> ✨</p>
 
 # <h3><samp>🧰 Things I Work With</samp></h3>
 
@@ -19,6 +19,8 @@
   <img alt="Express" src="https://img.shields.io/badge/-Express-000?style=flat-square&logo=express" />
   <img alt="Python" src="https://img.shields.io/badge/-Python-000?style=flat-square&logo=python" />
   <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-000?style=flat-square&logo=fastapi" />
+  <img alt="LangChain" src="https://img.shields.io/badge/-LangChain-000?style=flat-square&logo=langchain" />
+  <img alt="MCP" src="https://img.shields.io/badge/-MCP-000?style=flat-square&logo=modelcontextprotocol" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-000?style=flat-square&logo=postgresql" />
   <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-000?style=flat-square&logo=mongodb" />
   <img alt="Redis" src="https://img.shields.io/badge/-Redis-000?style=flat-square&logo=redis" />
